@@ -16,3 +16,6 @@ The user may supply cocktails in natural language. Convert their instructions in
 - Run `npm test` after data changes. Inspect the guest view if layout or images change.
 - For concurrent updates use the current blob SHA or commit and reject stale writes. Do not overwrite another writer's update automatically.
 - A browser draft is not the live menu. Commit only the user-authorized content and report the result.
+- The guest menu supports English and Hungarian. English is stored in the original fields. Hungarian cocktail text is in `cocktail.translations.hu`; translate name where appropriate, description, tastingNotes, ingredients, recipe, imageAlt, imageCredit and tags. Keep quantities, drink IDs, availability and images identical across languages.
+- Hungarian menu settings and the other-drinks list are in `menu.translations.hu.settings` and `menu.translations.hu.additionalDrinks`. Update both languages when changing menu content. Recognizable cocktail and brand names may stay in their original form.
+- Search indexes both languages and ignores accents. Language and view preferences are browser-local. The admin interface edits English; it preserves existing translations and discards a translated field if its English source changes, allowing an accurate English fallback until retranslated.

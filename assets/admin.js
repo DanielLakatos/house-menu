@@ -1,6 +1,7 @@
-import { validateMenu, safeImage, moveCocktail } from './model.js?v=3';
-import { GitHubMenu } from './github.js?v=3';
-import { el } from './menu.js?v=3';
+import { validateMenu, safeImage, moveCocktail } from './model.js?v=5';
+import { GitHubMenu } from './github.js?v=5';
+import { el } from './menu.js?v=5';
+import { setEnglishField } from './localization.js?v=5';
 const $ = selector => document.querySelector(selector);
 const form = $('#cocktail-form');
 const storageKey = 'house-menu-draft-v1:' + location.pathname;
@@ -23,9 +24,12 @@ function imagePreview() {
 function capture() {
   const drink = menu.cocktails.find(d => d.id === selected); if (!drink) return;
   for (const name of fields) {
-    if (name === 'available') drink[name] = field(name).checked;
-    else if (name === 'ingredients' || name === 'tags') drink[name] = field(name).value.split(name === 'tags' ? ',' : '\n').map(x=>x.trim()).filter(Boolean);
-    else if (name !== 'image' || field(name).value !== '[Uploaded image]') drink[name] = field(name).value;
+    let value;
+    if (name === 'available') value = field(name).checked;
+    else if (name === 'ingredients' || name === 'tags') value = field(name).value.split(name === 'tags' ? ',' : '\n').map(x=>x.trim()).filter(Boolean);
+    else if (name === 'image' && field(name).value === '[Uploaded image]') continue;
+    else value = field(name).value;
+    setEnglishField(drink, name, value);
   }
   persist(); renderList();
 }
@@ -75,8 +79,16 @@ if(ready) {
   for(const [id,direction] of [['up',-1],['down',1]]) $('#'+id).addEventListener('click',()=>{ moveCocktail(menu,selected,direction); persist(); renderList(); renderEditor(); });
   $('#image-upload').addEventListener('change',async event=>{const file=event.target.files[0]; if(!file)return; const drink=menu.cocktails.find(d=>d.id===selected); try{const image=await uploadImage(file); drink.image=image; delete drink.imageCrop; persist(); if(selected===drink.id)renderEditor(); status('Image added to your draft.');}catch(error){status(error.message,true);}});
   $('#remove-image').addEventListener('click',()=>{const drink=menu.cocktails.find(d=>d.id===selected); drink.image=''; delete drink.imageCrop; persist(); renderEditor();});
-  for(const key of ['title','intro','demo']) $('#'+key).addEventListener('input',()=>{menu.settings[key]=key==='demo'?$('#demo').checked:$('#'+key).value; persist(); if(key==='title')renderQr();});
-  $('#additional-drinks')?.addEventListener('input',()=>{menu.additionalDrinks=$('#additional-drinks').value.split('\n').map(name=>name.trim()).filter(Boolean);persist();});
+  for(const key of ['title','intro','demo']) $('#'+key).addEventListener('input',()=>{
+    const value=key==='demo'?$('#demo').checked:$('#'+key).value;
+    if(menu.settings[key]!==value) delete menu.translations?.hu?.settings?.[key];
+    menu.settings[key]=value;persist();if(key==='title')renderQr();
+  });
+  $('#additional-drinks')?.addEventListener('input',()=>{
+    const value=$('#additional-drinks').value.split('\n').map(name=>name.trim()).filter(Boolean);
+    if(JSON.stringify(menu.additionalDrinks)!==JSON.stringify(value)) delete menu.translations?.hu?.additionalDrinks;
+    menu.additionalDrinks=value;persist();
+  });
   $('#export').addEventListener('click',exportBackup);
   $('#import').addEventListener('change',async event=>{ const file=event.target.files[0]; if(!file)return; try{if(file.size>20*1024*1024)throw new Error('Choose a backup smaller than 20 MB.'); const imported=validateMenu(JSON.parse(await file.text())); if(!confirm('Replace this device’s draft with the imported menu? Export a backup first if you want to keep the current draft.'))return; menu=imported; selected=menu.cocktails[0]?.id;persist();render();status('Backup imported as a draft. Publish to update the guest menu.');}catch(error){status(error.message,true);}finally{event.target.value='';}});
   $('#connect').addEventListener('click',async()=>{

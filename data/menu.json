@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "settings": {
-    "title": "November 7 at Danny's",
+    "title": "Christmas at Judit and Daniel's",
     "intro": "Find something you fancy. I'll make it.",
     "demo": false
   },
@@ -30,7 +30,27 @@
         "fruity",
         "citrus",
         "silky"
-      ]
+      ],
+      "translations": {
+        "hu": {
+          "description": "Élénk dinnyés sour friss lime-mal és lágy tojásfehérjehabbal.",
+          "tastingNotes": "Dinnye · fanyar lime · selymes",
+          "ingredients": [
+            "60 ml Midori dinnyelikőr",
+            "30 ml limelé",
+            "1 tojásfehérje"
+          ],
+          "recipe": "Tedd az összes hozzávalót egy shakerbe. Először rázd össze szárazon, jég nélkül, majd adj hozzá jeget, és rázd össze újra. Szűrd behűtött coupe-pohárba.",
+          "name": "Midori Sour",
+          "tags": [
+            "gyümölcsös",
+            "citrusos",
+            "selymes"
+          ],
+          "imageAlt": "Midori Sour coupe-pohárban",
+          "imageCredit": "MI-vel készített illusztráció"
+        }
+      }
     },
     {
       "id": "old-fashioned",
@@ -56,7 +76,27 @@
       "tags": [
         "spirit-forward",
         "warming"
-      ]
+      ],
+      "translations": {
+        "hu": {
+          "description": "Bourbon egy kevés cukorral és aromás keserűvel, friss jégen tálalva.",
+          "tastingNotes": "Bourbon · narancshéj · melengető",
+          "ingredients": [
+            "60 ml bourbon whiskey",
+            "1 bárkanál cukorszirup",
+            "3 cseppentés Angostura keserű",
+            "Narancs- vagy citromhéj a díszítéshez"
+          ],
+          "recipe": "Öntsd a bourbont, a cukorszirupot és a keserűt egy keverőpohárba. Keverd jéggel 20–30 másodpercig. Szűrd friss jégre egy whiskys pohárba. Díszítsd narancs- vagy citromhéjjal.",
+          "name": "Old Fashioned",
+          "tags": [
+            "erős",
+            "melengető"
+          ],
+          "imageAlt": "Old Fashioned whiskys pohárban",
+          "imageCredit": "MI-vel készített illusztráció"
+        }
+      }
     },
     {
       "id": "mint-julep",
@@ -83,7 +123,28 @@
         "fresh",
         "minty",
         "cooling"
-      ]
+      ],
+      "translations": {
+        "hu": {
+          "description": "Bourbon, menta és egy kevés cukor, sok zúzott jéggel.",
+          "tastingNotes": "Friss menta · bourbon · hűsítő",
+          "ingredients": [
+            "75 ml bourbon whiskey",
+            "15 ml cukorszirup",
+            "8 mentalevél",
+            "Mentaág a díszítéshez"
+          ],
+          "recipe": "Tedd a mentát és a cukorszirupot egy whiskys pohárba, és finoman nyomkodd meg a leveleket. Öntsd hozzá a bourbont, majd töltsd félig apró szemű vagy zúzott jéggel. Keverd jól lehűlésig, és töltsd fel további jéggel. Díszítsd egy mentaággal.",
+          "name": "Mint Julep",
+          "tags": [
+            "friss",
+            "mentás",
+            "hűsítő"
+          ],
+          "imageAlt": "Mint Julep whiskys pohárban",
+          "imageCredit": "MI-vel készített illusztráció"
+        }
+      }
     },
     {
       "id": "hugo-spritz",
@@ -111,7 +172,29 @@
         "fresh",
         "floral",
         "sparkling"
-      ]
+      ],
+      "translations": {
+        "hu": {
+          "description": "Könnyű, szénsavas ital bodzaviráglikőrből, proseccóból és szódából, friss mentával.",
+          "tastingNotes": "Virágos · szénsavas · friss menta",
+          "ingredients": [
+            "30 ml St-Germain bodzaviráglikőr",
+            "60 ml prosecco",
+            "60 ml szódavíz",
+            "1 mentaág",
+            "Citromkarika a díszítéshez"
+          ],
+          "recipe": "Finoman nyomkodd meg a mentát egy highball pohárban. Öntsd hozzá a bodzaviráglikőrt, majd töltsd meg jéggel. Add hozzá a proseccót és a szódát. Díszítsd citromkarikával és a mentaággal.",
+          "name": "Hugo Spritz",
+          "tags": [
+            "friss",
+            "virágos",
+            "szénsavas"
+          ],
+          "imageAlt": "Hugo Spritz highball pohárban",
+          "imageCredit": "MI-vel készített illusztráció"
+        }
+      }
     },
     {
       "id": "whiskey-smash",
@@ -140,7 +223,29 @@
         "fresh",
         "minty",
         "citrus"
-      ]
+      ],
+      "translations": {
+        "hu": {
+          "description": "Friss citrommal és finoman megnyomkodott mentával készülő bourbon sour.",
+          "tastingNotes": "Citrom · friss menta · bourbon",
+          "ingredients": [
+            "60 ml bourbon whiskey",
+            "4 mentalevél",
+            "22,5 ml citromlé",
+            "22,5 ml cukorszirup",
+            "Citromgerezd és mentaág a díszítéshez"
+          ],
+          "recipe": "Egy shakerben finoman nyomkodd meg a mentát a kimért citromlével. Add hozzá a bourbont és a cukorszirupot. Rázd jéggel 10–12 másodpercig. Duplán szűrd friss jégre egy whiskys pohárba. Díszítsd citromgerezddel és egy mentaággal.",
+          "name": "Whiskey Smash",
+          "tags": [
+            "friss",
+            "mentás",
+            "citrusos"
+          ],
+          "imageAlt": "Whiskey Smash whiskys pohárban",
+          "imageCredit": "MI-vel készített illusztráció"
+        }
+      }
     },
     {
       "id": "godfather",
@@ -165,7 +270,26 @@
       "tags": [
         "nutty",
         "spirit-forward"
-      ]
+      ],
+      "translations": {
+        "hu": {
+          "description": "Jéggel kevert skót whisky és amaretto. Rövid ital lágy, édes mandulaízzel.",
+          "tastingNotes": "Mandula · maláta · lágy",
+          "ingredients": [
+            "45 ml blended skót whisky",
+            "15 ml amaretto",
+            "Narancshéj a díszítéshez"
+          ],
+          "recipe": "Öntsd a skót whiskyt és az amarettót egy whiskys pohárba. Adj hozzá jeget, lehetőleg egy nagy jégkockát, és röviden keverd át, hogy lehűljön. Díszítsd narancshéjjal.",
+          "name": "Godfather",
+          "tags": [
+            "mandulás",
+            "erős"
+          ],
+          "imageAlt": "Godfather whiskys pohárban",
+          "imageCredit": "MI-vel készített illusztráció"
+        }
+      }
     },
     {
       "id": "pantheon",
@@ -190,7 +314,26 @@
       "tags": [
         "herbal",
         "citrus"
-      ]
+      ],
+      "translations": {
+        "hu": {
+          "description": "Skót whisky, gyógynövényes Bénédictine és friss citrom egy rövid, rázott koktélban.",
+          "tastingNotes": "Gyógynövényes méz · citrom · maláta",
+          "ingredients": [
+            "30 ml blended skót whisky",
+            "15 ml Bénédictine",
+            "15 ml citromlé"
+          ],
+          "recipe": "Tedd az összes hozzávalót egy shakerbe. Rázd jéggel 10–12 másodpercig. Duplán szűrd egy behűtött coupe-pohárba.",
+          "name": "Pantheon",
+          "tags": [
+            "gyógynövényes",
+            "citrusos"
+          ],
+          "imageAlt": "Pantheon coupe-pohárban",
+          "imageCredit": "MI-vel készített illusztráció"
+        }
+      }
     },
     {
       "id": "espresso-martini",
@@ -218,7 +361,29 @@
         "coffee",
         "rich",
         "smooth"
-      ]
+      ],
+      "translations": {
+        "hu": {
+          "description": "Vodka, kávélikőr és eszpresszó, gazdag kávéízű koktéllá rázva, krémes habbal a tetején.",
+          "tastingNotes": "Pörkölt kávé · telt · lágy",
+          "ingredients": [
+            "60 ml vodka",
+            "15 ml kávélikőr",
+            "30 ml eszpresszó",
+            "7,5 ml cukorszirup",
+            "3 kávészem a díszítéshez"
+          ],
+          "recipe": "Öntsd a vodkát, a kávélikőrt, az eszpresszót és a cukorszirupot egy shakerbe. Rázd össze jéggel. Szűrd egy behűtött coupe-pohárba, és díszítsd három kávészemmel.",
+          "name": "Espresso Martini",
+          "tags": [
+            "kávés",
+            "telt",
+            "lágy"
+          ],
+          "imageAlt": "Espresso Martini coupe-pohárban",
+          "imageCredit": "MI-vel készített illusztráció"
+        }
+      }
     },
     {
       "id": "kentucky-maid",
@@ -247,7 +412,30 @@
         "fresh",
         "minty",
         "citrus"
-      ]
+      ],
+      "translations": {
+        "hu": {
+          "description": "Bourbon lime-mal, uborkával és mentával. Friss, citrusos ital jégen.",
+          "tastingNotes": "Uborka · menta · élénk lime",
+          "ingredients": [
+            "60 ml bourbon whiskey",
+            "8 mentalevél",
+            "2 uborkagerezd",
+            "30 ml limelé",
+            "22,5 ml cukorszirup",
+            "Uborkakarika és mentaág a díszítéshez"
+          ],
+          "recipe": "Tedd a mentát és az uborkát egy shakerbe, és finoman nyomkodd meg őket. Add hozzá a bourbont, a lime-levet és a cukorszirupot. Rázd jéggel 10–12 másodpercig. Duplán szűrd friss jégre egy whiskys pohárba. Díszítsd uborkakarikával és egy mentaággal.",
+          "name": "Kentucky Maid",
+          "tags": [
+            "friss",
+            "mentás",
+            "citrusos"
+          ],
+          "imageAlt": "Kentucky Maid whiskys pohárban",
+          "imageCredit": "MI-vel készített illusztráció"
+        }
+      }
     },
     {
       "id": "southside",
@@ -274,7 +462,28 @@
         "fresh",
         "minty",
         "citrus"
-      ]
+      ],
+      "translations": {
+        "hu": {
+          "description": "Üde gin sour citrommal és friss mentával, jég nélkül felszolgálva.",
+          "tastingNotes": "Fűszeres gin · citrom · menta",
+          "ingredients": [
+            "60 ml száraz gin",
+            "22,5 ml citromlé",
+            "22,5 ml cukorszirup",
+            "4 mentalevél"
+          ],
+          "recipe": "Tedd az összes hozzávalót egy shakerbe. Rázd jéggel 10–12 másodpercig. Duplán szűrd egy behűtött coupe-pohárba.",
+          "name": "Southside",
+          "tags": [
+            "friss",
+            "mentás",
+            "citrusos"
+          ],
+          "imageAlt": "Southside coupe-pohárban",
+          "imageCredit": "MI-vel készített illusztráció"
+        }
+      }
     },
     {
       "id": "whiskey-sour",
@@ -301,7 +510,28 @@
       "tags": [
         "citrus",
         "silky"
-      ]
+      ],
+      "translations": {
+        "hu": {
+          "description": "Bourbon és citrom, cukorral és tojásfehérjehabbal lágyítva, keserűvel a tetején.",
+          "tastingNotes": "Élénk citrom · bourbon · selymes",
+          "ingredients": [
+            "60 ml bourbon whiskey",
+            "22,5 ml citromlé",
+            "22,5 ml cukorszirup",
+            "1 tojásfehérje",
+            "1 cseppentés Angostura keserű"
+          ],
+          "recipe": "Tedd a bourbont, a citromlevet, a cukorszirupot és a tojásfehérjét egy shakerbe. Rázd össze szárazon, jég nélkül. Adj hozzá jeget, és rázd össze újra. Duplán szűrd egy behűtött coupe-pohárba, majd cseppentsd az aromás keserűt a hab tetejére.",
+          "name": "Whiskey Sour",
+          "tags": [
+            "citrusos",
+            "selymes"
+          ],
+          "imageAlt": "Whiskey Sour coupe-pohárban",
+          "imageCredit": "MI-vel készített illusztráció"
+        }
+      }
     },
     {
       "id": "elder-fashioned",
@@ -328,7 +558,28 @@
       "tags": [
         "floral",
         "spirit-forward"
-      ]
+      ],
+      "translations": {
+        "hu": {
+          "description": "Old Fashioned-változat bodzaviráglikőrrel és narancskeserűvel.",
+          "tastingNotes": "Bodzavirág · bourbon · narancs",
+          "ingredients": [
+            "60 ml bourbon whiskey",
+            "15 ml St-Germain bodzaviráglikőr",
+            "0,5 bárkanál cukorszirup",
+            "1 cseppentés narancskeserű",
+            "Narancshéj a díszítéshez"
+          ],
+          "recipe": "Öntsd a bourbont, a bodzaviráglikőrt, a cukorszirupot és a keserűt egy keverőpohárba. Keverd jéggel körülbelül 30 másodpercig. Szűrd egy nagy jégkockára egy whiskys pohárba. Díszítsd narancshéjjal.",
+          "name": "Elder Fashioned",
+          "tags": [
+            "virágos",
+            "erős"
+          ],
+          "imageAlt": "Elder Fashioned whiskys pohárban",
+          "imageCredit": "MI-vel készített illusztráció"
+        }
+      }
     },
     {
       "id": "death-and-taxes",
@@ -357,7 +608,30 @@
       "tags": [
         "herbal",
         "spirit-forward"
-      ]
+      ],
+      "translations": {
+        "hu": {
+          "description": "Skót whisky, gin, édes vermut és Bénédictine kevert koktélja kétféle keserűvel.",
+          "tastingNotes": "Gyógynövényes · aromás · karakteres",
+          "ingredients": [
+            "30 ml blended skót whisky",
+            "30 ml gin",
+            "22,5 ml édes vermut",
+            "7,5 ml Bénédictine",
+            "2 cseppentés Angostura keserű",
+            "2 cseppentés narancskeserű",
+            "Citromhéj a díszítéshez"
+          ],
+          "recipe": "Öntsd az összes folyékony hozzávalót egy keverőpohárba. Keverd jéggel, amíg lehűl. Szűrd egy behűtött coupe-pohárba, és díszítsd citromhéjjal.",
+          "name": "Death & Taxes",
+          "tags": [
+            "gyógynövényes",
+            "erős"
+          ],
+          "imageAlt": "Death & Taxes coupe-pohárban",
+          "imageCredit": "MI-vel készített illusztráció"
+        }
+      }
     },
     {
       "id": "don-lockwood",
@@ -384,7 +658,28 @@
       "tags": [
         "smoky",
         "rich"
-      ]
+      ],
+      "translations": {
+        "hu": {
+          "description": "Bourbon és Islay whisky juharsziruppal, csokoládés és aromás keserűvel.",
+          "tastingNotes": "Füstös · csokoládés · juharszirupos",
+          "ingredients": [
+            "30 ml bourbon whiskey",
+            "30 ml Islay whisky",
+            "7,5 ml juharszirup",
+            "2 cseppentés Steve the Bartender csokoládékeserű",
+            "1 cseppentés Angostura keserű"
+          ],
+          "recipe": "Öntsd az összes hozzávalót egy keverőpohárba. Keverd jéggel, amíg lehűl. Szűrd jégre egy whiskys pohárba.",
+          "name": "Don Lockwood",
+          "tags": [
+            "füstös",
+            "telt"
+          ],
+          "imageAlt": "Don Lockwood whiskys pohárban",
+          "imageCredit": "MI-vel készített illusztráció"
+        }
+      }
     },
     {
       "id": "bees-knees",
@@ -409,7 +704,26 @@
       "tags": [
         "citrus",
         "honey"
-      ]
+      ],
+      "translations": {
+        "hu": {
+          "description": "Gin, citrom és mézszirup egy élénk, finoman édes sour koktélban.",
+          "tastingNotes": "Méz · citrom · fűszeres gin",
+          "ingredients": [
+            "60 ml Threefold Dry gin",
+            "22,5 ml citromlé",
+            "22,5 ml mézszirup"
+          ],
+          "recipe": "Tedd az összes hozzávalót egy shakerbe. Rázd jéggel 10–12 másodpercig. Duplán szűrd egy behűtött coupe-pohárba.",
+          "name": "Bee's Knees",
+          "tags": [
+            "citrusos",
+            "mézes"
+          ],
+          "imageAlt": "Bee's Knees coupe-pohárban",
+          "imageCredit": "MI-vel készített illusztráció"
+        }
+      }
     },
     {
       "id": "kentucky-buck",
@@ -439,7 +753,30 @@
         "fresh",
         "fruity",
         "sparkling"
-      ]
+      ],
+      "translations": {
+        "hu": {
+          "description": "Bourbon és fűszeres gyömbérsör megnyomkodott eperrel, citrommal és egy kevés aromás keserűvel.",
+          "tastingNotes": "Eper · fűszeres gyömbér · élénk citrom",
+          "ingredients": [
+            "1 friss eper, szár nélkül",
+            "60 ml bourbon whiskey",
+            "15 ml friss citromlé",
+            "2 cseppentés Angostura keserű",
+            "Gyömbérsör a feltöltéshez",
+            "Friss eper a díszítéshez"
+          ],
+          "recipe": "Finoman nyomkodd meg a szárától megtisztított epret egy highball pohár alján. Add hozzá a bourbont, a citromlevet és a keserűt, majd töltsd meg a poharat jéggel. Öntsd fel gyömbérsörrel, és óvatosan keverd át úgy, hogy maradjon eper a pohár alján. Díszítsd friss eperrel.",
+          "name": "Kentucky Buck",
+          "tags": [
+            "friss",
+            "gyümölcsös",
+            "szénsavas"
+          ],
+          "imageAlt": "Kentucky Buck highball pohárban",
+          "imageCredit": "MI-vel készített illusztráció"
+        }
+      }
     },
     {
       "id": "cosmopolitan",
@@ -467,7 +804,28 @@
       "tags": [
         "fruity",
         "citrus"
-      ]
+      ],
+      "translations": {
+        "hu": {
+          "description": "Vodka, narancslikőr, vörös áfonya és friss lime. Üde, rózsaszín koktél, jég nélkül felszolgálva.",
+          "tastingNotes": "Vörös áfonya · citrus · enyhén fanyar",
+          "ingredients": [
+            "40 ml vodka, lehetőleg citrusos vodka",
+            "15 ml Cointreau vagy triple sec",
+            "15 ml friss limelé",
+            "30 ml vörösáfonya-lé",
+            "Citromhéj a díszítéshez"
+          ],
+          "recipe": "Öntsd a vodkát, a narancslikőrt, a lime-levet és a vörösáfonya-levet egy jéggel teli shakerbe. Rázd össze alaposan, és szűrd egy behűtött coupe-pohárba. Díszítsd citromhéjjal.",
+          "name": "Cosmopolitan",
+          "tags": [
+            "gyümölcsös",
+            "citrusos"
+          ],
+          "imageAlt": "Cosmopolitan coupe-pohárban",
+          "imageCredit": "MI-vel készített illusztráció"
+        }
+      }
     },
     {
       "id": "screwdriver",
@@ -488,7 +846,26 @@
       "tags": [
         "fruity",
         "juicy"
-      ]
+      ],
+      "translations": {
+        "hu": {
+          "description": "Vodka és narancslé jégen. Egyszerű, gyümölcsös ital, amit jólesik kortyolgatni.",
+          "tastingNotes": "Narancs · lédús · lágy",
+          "ingredients": [
+            "50 ml vodka",
+            "150 ml narancslé",
+            "Narancsgerezd a díszítéshez"
+          ],
+          "recipe": "Tölts meg egy highball poharat jéggel. Öntsd bele a vodkát és a narancslevet, majd óvatosan keverd össze. Díszítsd egy narancsgerezddel.",
+          "name": "Screwdriver",
+          "tags": [
+            "gyümölcsös",
+            "lédús"
+          ],
+          "imageAlt": "Screwdriver highball pohárban",
+          "imageCredit": "MI-vel készített illusztráció"
+        }
+      }
     },
     {
       "id": "whiskey-coke",
@@ -508,7 +885,25 @@
       "tags": [
         "sparkling",
         "sweet"
-      ]
+      ],
+      "translations": {
+        "hu": {
+          "name": "Whisky-kóla",
+          "description": "Whisky és Coca-Cola sok jéggel. Ismerős, egyszerű ital egy magas pohárban.",
+          "tastingNotes": "Kóla · karamell · melengető whisky",
+          "ingredients": [
+            "50 ml whisky",
+            "150 ml Coca-Cola"
+          ],
+          "recipe": "Tölts meg egy highball poharat jéggel. Öntsd bele a whiskyt, majd add hozzá a Coca-Colát. Óvatosan keverd át egyszer-kétszer, hogy ne menjen ki belőle a szénsav.",
+          "tags": [
+            "szénsavas",
+            "édes"
+          ],
+          "imageAlt": "Whisky-kóla highball pohárban",
+          "imageCredit": "MI-vel készített illusztráció"
+        }
+      }
     },
     {
       "id": "negroni",
@@ -531,7 +926,28 @@
         "bitter",
         "herbal",
         "spirit-forward"
-      ]
+      ],
+      "translations": {
+        "hu": {
+          "description": "Egyenlő arányban gin, vermut és Campari. Karakteres, kesernyés-édes koktél, lassú kortyolgatáshoz.",
+          "tastingNotes": "Keserű narancs · gyógynövényes · telt",
+          "ingredients": [
+            "30 ml gin",
+            "30 ml Campari",
+            "30 ml édes vörös vermut",
+            "Narancshéj a díszítéshez"
+          ],
+          "recipe": "Keverd a gint, a Camparit és a vermutot jéggel, amíg lehűl. Szűrd friss jégre egy whiskys pohárba. Enyhén nyomd össze a narancshéjat az ital fölött, hogy rákerüljenek az illóolajok, majd tedd a pohárba díszítésként.",
+          "name": "Negroni",
+          "tags": [
+            "keserű",
+            "gyógynövényes",
+            "erős"
+          ],
+          "imageAlt": "Negroni whiskys pohárban",
+          "imageCredit": "MI-vel készített illusztráció"
+        }
+      }
     },
     {
       "id": "margarita",
@@ -553,7 +969,27 @@
       "tags": [
         "citrus",
         "tart"
-      ]
+      ],
+      "translations": {
+        "hu": {
+          "description": "Tequila, friss lime és narancslikőr. Üde, citrusos klasszikus, egy kevés sóval a pohár peremén.",
+          "tastingNotes": "Friss lime · élénk · fanyar",
+          "ingredients": [
+            "50 ml blanco tequila",
+            "25 ml friss limelé",
+            "20 ml triple sec",
+            "Só és lime a díszítéshez"
+          ],
+          "recipe": "Dörzsöld be lime-mal egy coupe-pohár peremének felét, és mártsd sóba. Rázd össze a tequilát, a lime-levet és a triple secet jéggel. Finomszűrőn át szűrd a behűtött pohárba, és díszítsd lime-mal.",
+          "name": "Margarita",
+          "tags": [
+            "citrusos",
+            "fanyar"
+          ],
+          "imageAlt": "Margarita coupe-pohárban",
+          "imageCredit": "MI-vel készített illusztráció"
+        }
+      }
     }
   ],
   "additionalDrinks": [
@@ -563,5 +999,21 @@
     "Alcohol-free beer",
     "Wines",
     "Juices"
-  ]
+  ],
+  "translations": {
+    "hu": {
+      "settings": {
+        "title": "Karácsony Juditnál és Danielnél",
+        "intro": "Válassz valamit, ami tetszik. Elkészítem."
+      },
+      "additionalDrinks": [
+        "Kávé",
+        "Tea",
+        "Sör",
+        "Alkoholmentes sör",
+        "Borok",
+        "Gyümölcslevek"
+      ]
+    }
+  }
 }
