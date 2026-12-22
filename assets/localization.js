@@ -16,7 +16,7 @@ export const STRINGS = {
     count: (found, total, filtered) => filtered ? `${found} of ${total} cocktails` : `${total} ${total === 1 ? 'cocktail' : 'cocktails'}`
   },
   hu: {
-    defaultTitle: 'Karácsony Juditnál és Danielnél',
+    defaultTitle: 'Karácsony Juditnál és Daninál',
     menu: 'Itallap', browse: 'Koktélok böngészése', cocktails: 'Koktélok', search: 'Koktélok keresése',
     placeholder: 'Név, alapanyag vagy íz', clear: 'Törlés', view: 'Koktélok nézete', photos: 'Képekkel', compact: 'Tömör', language: 'Nyelv',
     loading: 'Koktélok betöltése…', recipe: 'Hozzávalók és elkészítés', recipeLabel: name => `Hozzávalók és elkészítés: ${name}`,
@@ -25,7 +25,7 @@ export const STRINGS = {
     empty: 'Most nincs koktél az itallapon. Kérdezd meg a házigazdát, mi kapható.',
     unavailable: 'Az itallap nem érhető el', error: 'Nem sikerült betölteni az itallapot. Frissítsd az oldalt, és próbáld újra.',
     otherTitle: 'Valami mást?', otherIntro: 'Ha nem koktélt innál, ezekből is választhatsz:',
-    description: 'Karácsonyi itallap Juditnál és Danielnél.',
+    description: 'Karácsonyi itallap Juditnál és Daninál.',
     count: (found, total, filtered) => filtered ? `${found} / ${total} koktél` : `${total} koktél`
   }
 };

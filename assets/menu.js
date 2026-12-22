@@ -1,5 +1,5 @@
 import { validateMenu, safeImage, findCocktails } from './model.js?v=5';
-import { STRINGS, SUPPORTED_LANGUAGES, localizeMenu } from './localization.js?v=5';
+import { STRINGS, SUPPORTED_LANGUAGES, localizeMenu } from './localization.js?v=7';
 
 export function el(tag, className, text) {
   const node = document.createElement(tag);
