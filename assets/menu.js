@@ -60,7 +60,7 @@ if (document.querySelector('#drinks')) {
   const viewKey = 'house-menu-view-v1';
   const languageKey = 'house-menu-language-v1';
   let view = 'photos';
-  let language = navigator.language?.toLowerCase().startsWith('hu') ? 'hu' : 'en';
+  let language = 'hu';
   let data, cards = [], empty, loadingError = false;
   try { if (localStorage.getItem(viewKey) === 'compact') view = 'compact'; } catch {}
   try { const saved = localStorage.getItem(languageKey); if (SUPPORTED_LANGUAGES.includes(saved)) language = saved; } catch {}

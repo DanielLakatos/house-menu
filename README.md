@@ -12,7 +12,7 @@ The current menu contains 20 cocktails: 15 imported from the host's Cocktails by
 
 ## Editing and publishing
 
-The guest page has an EN/HU switch covering controls, ingredients, recipes, descriptions, tasting notes, image descriptions and other drinks. It remembers the visitor's language choice and initially follows the browser's language. Cocktail and brand names retain their recognizable names where appropriate. Search accepts both English and Hungarian terms with or without accents.
+The guest page has an EN/HU switch covering controls, ingredients, recipes, descriptions, tasting notes, image descriptions and other drinks. New visitors start in Hungarian. A visitor's explicit language choice is remembered, including English. Cocktail and brand names retain their recognizable names where appropriate. Search accepts both English and Hungarian terms with or without accents.
 
 English remains in the original menu fields. Hungarian cocktail text is stored in each cocktail's `translations.hu`; menu title and other-drinks translations are in the top-level `translations.hu`. The admin interface edits English and preserves these translations. Changing an English field clears that field's older Hungarian translation, so the guest sees the updated English value until it is translated again. Agents should update both versions together.
 
